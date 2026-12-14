@@ -1,0 +1,6 @@
+name: blake-project
+
+dependencies:
+  - datasets
+  - torch
+  - transformers
