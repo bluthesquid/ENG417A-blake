@@ -2,5 +2,9 @@ name: blake-project
 
 dependencies:
   - datasets
+  - evaluate
+  - nltk pandas tqdm
+  - rouge_score
+  - sacrebleu
   - torch
   - transformers
