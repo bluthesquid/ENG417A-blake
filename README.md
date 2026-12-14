@@ -1,8 +1,7 @@
 # ENG417A-blake-eden
 
 # Installation
-To install, use
-  conda env create -f environment.yaml
+To install and set up an environment with the proper dependencies, use "conda env create -f environment.yaml"
 
 # Description
 This code finetunes an ASR model (whisper-tiny), translation model (t5-efficient-base), and end-to-end model (whisper-tiny) using the AST split of Spanish data from YODAS-granary. To "create" a cascade model, outputs from the ASR model are input to the translation model. It then tests the models, also using examples YODAS-granary, and calculates the BLEU and ROUGE scores for the cascade and end-to-end model. It also outputs a subset of the test translations to be checked for lexical and morphological errors / check that you are getting useful results.
