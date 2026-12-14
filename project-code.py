@@ -1,5 +1,10 @@
-#import the models
+from transformers import (AutoTokenizer, AutoModelForSeq2SeqLM, WhisperProcessor, WhisperForConditionalGeneration, WhisperTokenizer)
+from datasets import load_dataset
+import torch
+from tqdm import tqdm
+import evaluate
 
+#import the models
 asr_processor = WhisperProcessor.from_pretrained("openai/whisper-tiny")
 asr_tokenizer = WhisperTokenizer.from_pretrained("openai/whisper-tiny", language="spanish", task="transcribe")
 asr_model = WhisperForConditionalGeneration.from_pretrained("openai/whisper-tiny")
